@@ -1,0 +1,30 @@
+[
+  {
+    "id": "snr",
+    "name": "SNR",
+    "mac_format": "dot",
+    "mac_command": "show mac address-table address {mac}",
+    "parser": "standard"
+  },
+  {
+    "id": "huawei",
+    "name": "Huawei",
+    "mac_format": "dash",
+    "mac_command": "display mac-address {mac}",
+    "parser": "huawei"
+  },
+  {
+    "id": "eltex",
+    "name": "Eltex",
+    "mac_format": "colon",
+    "mac_command": "show mac address-table dynamic address {mac}",
+    "parser": "eltex"
+  },
+  {
+    "id": "tplink",
+    "name": "TP-Link",
+    "mac_format": "colon",
+    "mac_command": "show mac address-table address {mac}",
+    "parser": "tplink"
+  }
+]
